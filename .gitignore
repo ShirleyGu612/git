@@ -1,0 +1,21 @@
+# WorkBuddy 工具内部数据
+.workbuddy/
+
+# 系统生成文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 临时与日志文件
+*.tmp
+*.log
+*.swp
+
+# 常见依赖目录
+node_modules/
+__pycache__/
+.venv/
+
+# 本地环境配置
+.env
+.env.local
